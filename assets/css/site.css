@@ -274,15 +274,27 @@ dl, dd { margin: 0; }
   :root:not([data-theme="light"]) .theme-toggle .i-sun { display: block; }
   :root:not([data-theme="light"]) .theme-toggle .i-moon { display: none; }
 }
+/* Phones keep the name beside the mark, one line: the name and the links step down in size instead. */
 @media (max-width: 560px) {
-  .nav .brand span { display: none; }
+  .brand { gap: 6px; }
+  .brand img { width: 28px; height: 28px; }
+  .nav .brand span { font-size: var(--t-small); }
   .nav-links a { padding: 0 var(--s-2); }
 }
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .nav { gap: 0; padding-inline: var(--s-3) var(--s-1); }
-  .brand { margin-right: auto; flex: none; }
+  .brand { flex: none; }
+  .nav .brand span { font-size: var(--t-meta); }
   .nav-links { gap: 0; }
   .nav-links a { padding: 0 var(--s-1); font-size: var(--t-meta); }
+}
+/* Products only jumps to the home section; under 386px (a 375px iPhone, 360px Android) it gives way to the name. */
+@media (max-width: 385px) {
+  .nav-links a[href="/#products"] { display: none; }
+}
+@media (max-width: 360px) {
+  .brand { padding-inline: var(--s-1); margin-left: calc(-1 * var(--s-1)); }
+  .brand img { width: 26px; height: 26px; }
 }
 
 /* ---------- Buttons ---------- */
