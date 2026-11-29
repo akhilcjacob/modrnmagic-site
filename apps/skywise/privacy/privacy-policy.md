@@ -1,68 +1,83 @@
-**Privacy Policy**
+# SkyWise privacy policy
 
-Modrn Magic LLC built the SkyWise app as a Commercial app. This SERVICE is provided by Modrn Magic LLC and is intended for use as is.
+Last updated: November 28, 2026
 
-This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
+Modrn Magic LLC ("Tiny Bad Ideas", "we", "us") makes SkyWise, a weather app for iPhone and Android with an AI chat assistant. This policy explains what information the app collects, how it is used, who else receives it, and the choices you have.
 
-If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
+## Information we collect
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at SkyWise unless otherwise defined in this Privacy Policy.
+**Your account.** SkyWise asks you to sign in before you use it. You can sign in with Google, with Apple on iPhone, or as a guest without giving any details. Sign-in runs through Firebase Authentication, which keeps an account ID for you and, if you use Google or Apple, the email address and name that the provider shares with us. With Sign in with Apple you can choose to hide your email address.
 
-**Information Collection and Use**
+**Your account record.** For each account we store, in Google Cloud Firestore: your account ID, your email address (empty for a guest), your plan (Free or Pro), how many questions you have asked the assistant today, your daily limit, and the date of your last question. We use this record to apply the daily limit and to know whether you have Pro.
 
-For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to email address, number of messages to the assistant. The information that we request will be retained by us and used as described in this privacy policy.
+**Your location.** If you allow it, the app reads your device's location while you use it, to show the weather where you are. The app turns your coordinates into a place name with your phone's built-in geocoding service (Apple's on iPhone, Google's on Android). We do not store your location on our servers.
 
-The app does use third-party services that may collect information used to identify you.
+**Places you save.** Cities you search for and save, and your display settings, are stored only on your device.
 
-Link to the privacy policy of third-party service providers used by the app
+**Questions to the assistant.** When you ask the assistant a question, the app sends the text you type, the name of the city you are looking at, and a short summary of its forecast to Google's Gemini model through Firebase AI Logic. We do not save your questions or the answers on our servers. Please do not include personal information in your questions.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
-*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-*   [RevenueCat](https://www.revenuecat.com/privacy)
+**Purchases.** If you buy SkyWise Pro, the purchase is handled by the App Store or Google Play. RevenueCat, which manages subscriptions for us, receives your purchase history and your SkyWise account ID so it can tell the app whether you have Pro. We never see your payment card details.
 
-**Log Data**
+**Ads.** The free plan shows banner ads from Google AdMob. To choose and measure ads, AdMob can collect information such as your device's advertising ID where it is available, your IP address, device model, operating system version, and how you interact with ads. The app does not ask for permission to track on iPhone, so on iPhone AdMob does not receive your advertising identifier (IDFA). Pro users do not see ads.
 
-We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+**Crash and performance data.** The app uses Firebase Crashlytics to tell us when it crashes and Firebase Performance Monitoring to measure how fast it loads and how its network requests perform. These reports include device and operating system details, app version, a Firebase installation ID, and timing or crash details. They do not include your name or email address.
 
-**Cookies**
+**Usage analytics.** Some versions of SkyWise include Google Analytics for Firebase. In those versions, Google Analytics collects information about how you use the app, such as which screens you open, when you open the app, and how long you use it, together with your device model, operating system version, app version, approximate location derived from your IP address, a Firebase app instance ID, and, where it is available, your device's advertising ID. We use it to understand how people use the app and to improve it. It does not include your name or email address. To limit it, you can reset or delete your advertising ID in your device settings (on Android, Settings > Google > Ads; on iPhone, the app does not receive your advertising identifier), or stop using and uninstall the app, which ends the collection. You can also email us to ask us to delete analytics data linked to your device.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+**In-app messages.** The app uses Firebase In-App Messaging, which can show short messages inside the app and records whether a message was shown or tapped, linked to a Firebase installation ID.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+## Weather data sources
 
-**Service Providers**
+To show the forecast, the app sends the coordinates, city name, state, or ZIP code of the place you are viewing to these public weather services, which return the weather for that place:
 
-We may employ third-party companies and individuals due to the following reasons:
+- the U.S. National Weather Service (api.weather.gov), for forecasts and alerts;
+- the U.S. EPA (data.epa.gov), for the UV index by ZIP code;
+- AirNow (airnowapi.org), for air quality;
+- sunrise-sunset.org, for sunrise and sunset times; and
+- OpenWeather (openweathermap.org), for the city search, which receives the text you type into the search box.
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+These services also receive your IP address, as any website you visit does. We do not send them your name, email address, or account ID.
 
-We want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## How we use information
 
-**Security**
+We use the information above to run the app: to sign you in, show the weather for the places you choose, answer your questions, apply the daily question limit, unlock Pro, show ads on the free plan, understand how the app is used, and find and fix problems. We do not sell your personal information, and we do not use it for any other purpose.
 
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+## Service providers
 
-**Links to Other Sites**
+These companies receive information to provide parts of the app for us, under their own privacy policies:
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+- Google Firebase (Authentication, Cloud Firestore, AI Logic and the Gemini API, Google Analytics for Firebase in versions that include it, Crashlytics, Performance Monitoring, In-App Messaging): [Firebase privacy](https://firebase.google.com/support/privacy) and [Google privacy policy](https://policies.google.com/privacy)
+- Google AdMob: [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
+- RevenueCat: [RevenueCat privacy policy](https://www.revenuecat.com/privacy)
+- Apple and Google, for sign-in, purchases, and geocoding
 
-**Children’s Privacy**
+Google processes the text you send to the assistant under its terms for the Gemini API, and it may keep that text and use it to provide and improve its services.
 
-These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.
+## How long we keep information
 
-**Changes to This Privacy Policy**
+We keep your account record while your account exists. When you ask us to delete your account, we delete your account record from Firestore and your Firebase Authentication account. Crashlytics keeps crash reports for 90 days. RevenueCat, the app stores, and Google keep their own records under their own policies, and the app stores keep your purchase history.
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
+## Your choices and rights
 
-This policy is effective as of 2024-02-23
+- You can use SkyWise as a guest, deny location access and search for cities instead, or remove ads by buying Pro.
+- You can ask us for a copy of the information we hold about you, or ask us to correct or delete it. To delete your account and its data, follow the steps on the [delete your SkyWise account](https://modrnmagic.app/apps/skywise/privacy/delete-account/) page, or use Request Account Deletion in the app's settings.
+- Depending on where you live, for example in the European Economic Area, the United Kingdom, or California, you may have further rights, such as to object to or limit some uses of your data. Email us to use them.
 
-**Contact Us**
+We respond to every privacy request within 30 days. We may ask you to confirm the request from the email address on your account. You can also contact your local data protection authority.
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at support@modrnmagic.app.
+## Security
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+We use the security measures built into the Google and RevenueCat services described above, and data travels over encrypted connections. No method of sending or storing data is completely secure, so we cannot guarantee absolute security.
+
+## Children
+
+SkyWise is not directed to children under 13, or under 16 in the European Economic Area and the United Kingdom, and we do not knowingly collect personal information from them. If you believe a child has created an account, contact us and we will delete the account and its data.
+
+## Changes to this policy
+
+When we change this policy, we post the new version on this page and update the date at the top. If a change materially affects how we use your information, we will also tell you in the app or by email where we can before it takes effect.
+
+## Contact us
+
+Modrn Magic LLC, San Diego, California, USA  
+Email: support@modrnmagic.app

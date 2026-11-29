@@ -1,6 +1,6 @@
-# Modrn Magic
+# Tiny Bad Ideas
 
-> Modrn Magic (modrnmagic.app) is an independent product studio founded by Akhil Jacob in San Diego, California. It designs, builds, and runs its own apps for iPhone, Android, and the web. It does not publish client work on this site.
+> Tiny Bad Ideas (modrnmagic.app) is an independent product studio founded by Akhil Jacob in San Diego, California. It designs, builds, and runs its own apps for iPhone, Android, and the web. It does not publish client work on this site.
 
 Key facts:
 
@@ -12,7 +12,7 @@ Key facts:
 
 ## Products
 
-- [Flowmoro](https://modrnmagic.app/apps/flowmoro/): Flowmoro is a Pomodoro focus timer for iPhone and Android. It keeps the screen quiet, lets you set your own work and break lengths, and collects no data. Available: [App Store](https://apps.apple.com/us/app/flowmoro/id6717611672), [Google Play](https://play.google.com/store/apps/details?id=com.modrnmagic.flowmoro). Price on the US App Store: $0.99. First released Oct 5, 2024.
+- [Flowmoro](https://modrnmagic.app/apps/flowmoro/): Flowmoro is a Pomodoro focus timer for iPhone and Android. It keeps the screen quiet, lets you set your own work and break lengths, and sends us no data. Available: [App Store](https://apps.apple.com/us/app/flowmoro/id6717611672), [Google Play](https://play.google.com/store/apps/details?id=com.modrnmagic.flowmoro). Price on the US App Store: $0.99. First released Oct 5, 2024.
 - [Astro Defender](https://modrnmagic.app/apps/astrodefender/): Astro Defender is an arcade space shooter for iPhone and Android. You hold the center of the screen, rotate, and shoot down incoming enemies before they reach Earth, earning upgrades as you go. Available: [App Store](https://apps.apple.com/us/app/astro-defender-cosmic-crusade/id6478248785), [Google Play](https://play.google.com/store/apps/details?id=com.modrnmagic.astrodefender). Price on the US App Store: free. First released Feb 29, 2024.
 - [SkyWise](https://modrnmagic.app/apps/skywise/): SkyWise is a weather app for iPhone and Android with a built-in AI assistant. Alongside the forecast, you can ask plain questions like whether it is a good day for a barbecue or which shoes to wear. Available: [App Store](https://apps.apple.com/us/app/skywise/id6473301938), [Google Play](https://play.google.com/store/apps/details?id=com.modrnmagic.skywise). Price on the US App Store: free. First released Feb 13, 2024.
 - [InboxHiive](https://modrnmagic.app/apps/inboxhiiv/): InboxHiive turns podcast episodes into clean, readable newsletters. Subscribe to the shows you follow and get an AI-written summary, key insights, and a chapter-by-chapter breakdown of each new episode in your inbox. Available: [Website](https://inboxhiive.com). Free plan available.
@@ -39,7 +39,7 @@ Key facts:
 
 ## Founder
 
-- [Akhil Jacob](https://akhilcjacob.com/): founder of Modrn Magic. Engineering notes at https://engineering.akhilcjacob.com/, code at https://github.com/akhilcjacob, LinkedIn at https://www.linkedin.com/in/akhilcjacob.
+- [Akhil Jacob](https://akhilcjacob.com/): founder of Tiny Bad Ideas. Engineering notes at https://engineering.akhilcjacob.com/, code at https://github.com/akhilcjacob, LinkedIn at https://www.linkedin.com/in/akhilcjacob.
 
 ## Optional
 

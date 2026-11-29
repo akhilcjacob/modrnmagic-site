@@ -1,8 +1,8 @@
 # Astro Defender privacy policy
 
-Astro Defender is made by Modrn Magic LLC.
+Last updated: November 28, 2026
 
-Modrn Magic LLC built the Astro Defender: Cosmic Crusade app as a commercial app. This service is provided by Modrn Magic LLC and is intended for use as is.
+Modrn Magic LLC ("Tiny Bad Ideas", "we", "us") makes Astro Defender: Cosmic Crusade, an arcade game for iPhone and Android. The game is offered under its [terms of service](https://modrnmagic.app/apps/astrodefender/tos/).
 
 This page explains what information the app collects, how it is used, and the choices you have. It covers every version of the app, up to and including version 1.4, and it says where a newer version works differently from an older one.
 
@@ -101,16 +101,21 @@ We value your trust and use commercially acceptable means to protect information
 
 The app may contain links to other sites, including ads. If you click a third-party link, you will be directed to that site. These sites are not operated by us, so we strongly advise you to review their privacy policies. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
 
+## Your choices and rights
+
+You can use the consent form and the Privacy button described above, Apple's tracking setting on iPhone, and your device's ad settings to reset or limit your advertising ID. Depending on where you live, for example in the European Economic Area, the United Kingdom, or California, you may have rights to access, correct, or delete your personal information, or to object to or limit some uses of it. Because we keep no player data of our own, most of these requests are met through Google's controls, and we will tell you how to use them. Email us to make a request, and we respond within 30 days. You can also contact your local data protection authority.
+
 ## Children's Privacy
 
-The app is not directed to anyone under the age of 13. We do not knowingly collect personal information from children under 13. The app has no accounts, and we keep no player data on servers of our own. The ad, analytics and crash reporting services described above do collect device identifiers and other information from every device that runs the app. If you are a parent or guardian and believe your child has used the app, contact us. We cannot look up or delete data held by those services, but we will tell you how to reset your child's advertising ID and where to use Google's own controls, including how to ask Google to delete data it holds.
+The app is not directed to children under 13, or under 16 in the European Economic Area and the United Kingdom. We do not knowingly collect personal information from them. The app has no accounts, and we keep no player data on servers of our own. The ad, analytics and crash reporting services described above can still collect device identifiers and other information from a device that runs the app, within the limits described above for each version and your consent choices. If you are a parent or guardian and believe your child has used the app, contact us. We cannot look up or delete data held by those services, but we will tell you how to reset your child's advertising ID and where to use Google's own controls, including how to ask Google to delete data it holds.
 
 ## Changes to This Privacy Policy
 
-We may update this policy from time to time, for example when a new version of the app changes what it collects. We will post the new policy on this page, so please review it periodically.
-
-This policy is effective as of October 17, 2026.
+We may update this policy from time to time, for example when a new version of the app changes what it collects. We will post the new policy on this page and update the date at the top, so please review it periodically.
 
 ## Contact Us
 
-If you have any questions or suggestions about this privacy policy, or want to ask a question about your data, contact us at support@modrnmagic.app. We keep no player data of our own and cannot look up or delete data held by Google, but we will tell you how to reset your advertising ID and how to use Google's controls, including how to ask Google to delete data it holds.
+If you have any questions or suggestions about this privacy policy, or want to ask a question about your data, contact us at support@modrnmagic.app. We respond within 30 days. We keep no player data of our own and cannot look up or delete data held by Google, but we will tell you how to reset your advertising ID and how to use Google's controls, including how to ask Google to delete data it holds.
+
+Modrn Magic LLC, San Diego, California, USA  
+Email: support@modrnmagic.app

@@ -1,26 +1,48 @@
-# Privacy Policy
+# Flowmoro privacy policy
 
-**Effective Date:** September 25, 2024
+Last updated: November 28, 2026
 
-**Modrn Magic LLC** ("we", "our", or "us") operates the **Flowmoro** mobile application (the "App"). This page is used to inform users regarding our policies with the collection, use, and disclosure of Personal Information if anyone decides to use our App.
+Modrn Magic LLC ("Tiny Bad Ideas", "we", "us") makes Flowmoro, a Pomodoro timer app for iPhone and Android. This policy explains what information the app handles and the choices you have. The app is offered under its [terms of service](https://modrnmagic.app/apps/flowmoro/tos/).
 
-## 1. Information We Collect
-The Flowmoro app does not collect any personal data, such as your name, email address, location, or any other personally identifiable information.
+## Information we collect
 
-## 2. Usage of Data
-The App is designed solely to provide a timer for productivity purposes. We do not collect or store any personal data or usage data. Any notifications sent through the App are local notifications managed on your device and are not transmitted to our servers or any third-party servers.
+Flowmoro has no accounts and no sign-in, and it does not ask for your name, email address, location, or any other personal details. It contains no ads, no analytics, and no crash reporting tools. We do not receive any data from the app.
 
-## 3. Notifications
-The Flowmoro app uses notifications to alert you about the start and end of Pomodoro sessions. These notifications are handled locally on your device. You can control notification preferences through your device settings.
+## Information stored on your device
 
-## 4. Third-Party Services
-Our App does not use any third-party services that collect data.
+Your timer lengths, colors, and other settings are saved only on your device. They are not sent to us or to any server, and they are deleted when you delete the app.
 
-## 5. Security
-Since we do not collect any personal information or data, there is no sensitive information that could be compromised. We aim to keep the App secure and updated regularly to prevent any unauthorized access.
+## Notifications
 
-## 6. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, we advise you to review this page periodically for any changes. We will notify you of any changes by updating the date at the top of this Privacy Policy.
+Flowmoro uses notifications to tell you when a work session or a break starts and ends. These are local notifications: your device schedules and shows them, and they are not sent through our servers or anyone else's. You can turn them off in your device settings.
 
-## 7. Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at **support@modrnmagic.app**.
+## Google Fonts
+
+The app shows its text in the Poppins typeface, which it downloads from Google Fonts the first time it needs it and then keeps on your device. Like any download, this request sends your device's IP address and basic technical details, such as the operating system, to Google, which handles them under the [Google privacy policy](https://policies.google.com/privacy). Beyond that, the request does not include your settings or anything about how you use the timer.
+
+## Links and email
+
+If you tap a link or the contact email in the app, it opens in your browser or email app, and what you send there is covered by that service and, for email to us, by this policy.
+
+## Your choices and rights
+
+Because the app sends us no data, we hold no personal information about you from the app. If you email us, we use your message only to reply, and we keep it only as long as we need it to help you, unless you ask us to delete it sooner. Depending on where you live, for example in the European Economic Area, the United Kingdom, or California, you may have rights to access, correct, or delete your personal information. Email us to make a request, and we respond within 30 days.
+
+## Security
+
+Your settings stay on your device and are protected by its own security. No method of storing data is completely secure, so we cannot guarantee absolute security.
+
+## Children
+
+Flowmoro is not directed to children under 13, or under 16 in the European Economic Area and the United Kingdom, and we do not knowingly collect personal information from them. The app sends no personal information to us.
+
+## Changes to this policy
+
+When we change this policy, for example because a new version of the app works differently, we post the new version on this page and update the date at the top.
+
+## Contact us
+
+If you have any questions about this policy, contact us at support@modrnmagic.app.
+
+Modrn Magic LLC, San Diego, California, USA  
+Email: support@modrnmagic.app

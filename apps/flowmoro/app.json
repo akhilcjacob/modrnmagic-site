@@ -4,11 +4,11 @@
   "status": "live",
   "kind": "app",
   "oneliner": "A minimalist Pomodoro timer for focused work.",
-  "summary": "Flowmoro is a Pomodoro focus timer for iPhone and Android. It keeps the screen quiet, lets you set your own work and break lengths, and collects no data.",
+  "summary": "Flowmoro is a Pomodoro focus timer for iPhone and Android. It keeps the screen quiet, lets you set your own work and break lengths, and sends us no data.",
   "description": [
     "Flowmoro is a focus timer built around the Pomodoro Technique: work in short, timed sessions and take regular breaks so you stay sharp through the day without burning out.",
     "The interface is deliberately uncluttered. You see the time left, a fill that tracks the session, and one button. Work length, break length, and the number of cycles are all adjustable, and a set of theme colors plus a dark mode let it match your setup.",
-    "Flowmoro does not collect or share any data. There is no account and no sign-in."
+    "Flowmoro sends no data to us and has no ads or analytics. There is no account and no sign-in."
   ],
   "features": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "title": "Private by design",
-      "body": "No account, no tracking. Flowmoro does not collect or share data."
+      "body": "No account, no tracking. Flowmoro sends no data to us."
     }
   ],
   "faq": [
     {
       "q": "What is Flowmoro?",
-      "a": "Flowmoro is a minimalist Pomodoro timer app for iPhone and Android made by Modrn Magic. It alternates timed work sessions with breaks to help you focus."
+      "a": "Flowmoro is a minimalist Pomodoro timer app for iPhone and Android made by Tiny Bad Ideas. It alternates timed work sessions with breaks to help you focus."
     },
     {
       "q": "How much does Flowmoro cost?",
@@ -39,7 +39,7 @@
     },
     {
       "q": "Does Flowmoro collect my data?",
-      "a": "No. Flowmoro has no account system and does not collect or share personal data."
+      "a": "No. Flowmoro has no account, ads, or analytics, and sends no personal data to us. It downloads its font from Google Fonts, as the privacy policy explains."
     }
   ],
   "category": "ProductivityApplication",
@@ -108,8 +108,8 @@
     "terms": "tos/"
   },
   "meta": {
-    "page": "Flowmoro is a Pomodoro focus timer for iPhone and Android. It keeps the screen quiet, lets you set your own work and break lengths, and collects no data.",
-    "privacy": "The privacy policy for Flowmoro, the Pomodoro timer for iPhone and Android by Modrn Magic: what the app collects, how it is used, and who to contact.",
-    "terms": "The terms of service for Flowmoro, the Pomodoro timer for iPhone and Android by Modrn Magic: the rules for using the app and how to contact support."
+    "page": "Flowmoro is a Pomodoro focus timer for iPhone and Android. It keeps the screen quiet, lets you set your own work and break lengths, and sends us no data.",
+    "privacy": "The privacy policy for Flowmoro, the Pomodoro timer for iPhone and Android by Tiny Bad Ideas: what the app collects, how it is used, and who to contact.",
+    "terms": "The terms of service for Flowmoro, the Pomodoro timer for iPhone and Android by Tiny Bad Ideas: the rules for using the app and how to contact support."
   }
 }

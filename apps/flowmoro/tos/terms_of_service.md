@@ -1,29 +1,77 @@
-**Terms & Conditions**  
+# Flowmoro terms of service
 
-These terms and conditions applies to the Flowmoro app (hereby referred to as "Application") for mobile devices that was created by Modrn Magic LLC (hereby referred to as "Service Provider") as a Paid service.
+Last updated: November 28, 2026
 
-Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. It is strongly advised that you thoroughly read and understand these terms prior to using the Application. Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.
+## 1. Agreement
 
-The Service Provider is dedicated to ensuring that the Application is as beneficial and efficient as possible. As such, they reserve the right to modify the Application or charge for their services at any time and for any reason. The Service Provider assures you that any charges for the Application or its services will be clearly communicated to you.
+These terms are an agreement between you and Modrn Magic LLC ("Tiny Bad Ideas", "we", "us"), a California limited liability company, and they cover your use of Flowmoro, a Pomodoro timer app for iPhone and Android (the "App"). By downloading or using the App, you agree to these terms and to the [Flowmoro privacy policy](https://modrnmagic.app/apps/flowmoro/privacy/). If you do not agree, do not use the App.
 
-The Application stores and processes personal data that you have provided to the Service Provider in order to provide the Service. It is your responsibility to maintain the security of your phone and access to the Application. The Service Provider strongly advise against jailbreaking or rooting your phone, which involves removing software restrictions and limitations imposed by the official operating system of your device. Such actions could expose your phone to malware, viruses, malicious programs, compromise your phone's security features, and may result in the Application not functioning correctly or at all.
+## 2. Who can use the App
 
-Please be aware that the Service Provider does not assume responsibility for certain aspects. Some functions of the Application require an active internet connection, which can be Wi-Fi or provided by your mobile network provider. The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to Wi-Fi or if you have exhausted your data allowance.
+You must be at least 13 years old to use the App, or at least 16 in the European Economic Area and the United Kingdom. If you are under the age of majority where you live, a parent or guardian must agree to these terms for you.
 
-If you are using the application outside of a Wi-Fi area, please be aware that your mobile network provider's agreement terms still apply. Consequently, you may incur charges from your mobile provider for data usage during the connection to the application, or other third-party charges. By using the application, you accept responsibility for any such charges, including roaming data charges if you use the application outside of your home territory (i.e., region or country) without disabling data roaming. If you are not the bill payer for the device on which you are using the application, they assume that you have obtained permission from the bill payer.
+## 3. License and ownership
 
-Similarly, the Service Provider cannot always assume responsibility for your usage of the application. For instance, it is your responsibility to ensure that your device remains charged. If your device runs out of battery and you are unable to access the Service, the Service Provider cannot be held responsible.
+We grant you a limited, personal, non-exclusive, non-transferable, revocable license to use the App on devices you own or control, for your personal, non-commercial use, under these terms and the rules of the app store you downloaded it from. The App, including its software, design, text, graphics, sounds, and trademarks, belongs to us or our licensors, and these terms do not give you any other rights in it.
 
-In terms of the Service Provider's responsibility for your use of the application, it is important to note that while they strive to ensure that it is updated and accurate at all times, they do rely on third parties to provide information to them so that they can make it available to you. The Service Provider accepts no liability for any loss, direct or indirect, that you experience as a result of relying entirely on this functionality of the application.
+If you send us feedback or suggestions, we may use them without any obligation to you.
 
-The Service Provider may wish to update the application at some point. The application is currently available as per the requirements for the operating system (and for any additional systems they decide to extend the availability of the application to) may change, and you will need to download the updates if you want to continue using the application. The Service Provider does not guarantee that it will always update the application so that it is relevant to you and/or compatible with the particular operating system version installed on your device. However, you agree to always accept updates to the application when offered to you. The Service Provider may also wish to cease providing the application and may terminate its use at any time without providing termination notice to you. Unless they inform you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must cease using the application, and (if necessary) delete it from your device.
+## 4. Acceptable use
 
-**Changes to These Terms and Conditions**
+You agree not to:
 
-The Service Provider may periodically update their Terms and Conditions. Therefore, you are advised to review this page regularly for any changes. The Service Provider will notify you of any changes by posting the new Terms and Conditions on this page.
+- copy, modify, translate, or make derivative versions of the App, or try to extract its source code, except where the law allows this despite this restriction;
+- use the App for anything unlawful, harmful, or fraudulent;
+- interfere with the App or the services it relies on; or
+- resell or provide the App to others.
 
-These terms and conditions are effective as of 2024-09-25
+## 5. Price and refunds
 
-**Contact Us**
+You buy the App once through the App Store or Google Play at the price shown in the store, and that store charges you. There is no subscription and no in-app purchase. Refund requests are handled by the store you bought from, under its policies. We do not give refunds except where the store's policy or the law requires it. If we stop offering the App, we do not owe a refund for an app you already bought, except where the law requires it.
 
-If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at support@modrnmagic.app.
+## 6. Third-party services
+
+The App downloads its typeface from Google Fonts and uses your device's notification system for timer alerts. The App and its stores rely on services from Apple and Google, which have their own terms. We are not responsible for third-party services or websites. Timer alerts depend on your device's notification and battery settings, so we cannot promise every alert will arrive on time.
+
+## 7. App store terms
+
+If you got the App from the Apple App Store, you also agree to these terms. These terms are between you and us, not Apple, and we, not Apple, are responsible for the App and its content. Apple has no duty to provide maintenance or support for it. If the App fails to meet any warranty that applies, you can tell Apple, and Apple will refund the purchase price, if any; to the extent the law allows, Apple has no other warranty obligation. We, not Apple, are responsible for handling any claim about the App, including product liability claims, claims that it fails to meet a legal or regulatory requirement, consumer protection claims, and claims that it infringes someone's intellectual property. You confirm that you are not in a country subject to a U.S. government embargo and are not on a U.S. government list of prohibited or restricted parties. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you. If you got the App from Google Play, Google Play's terms also apply to your use of the store.
+
+## 8. Changes to the App and termination
+
+We may change, update, or stop offering all or part of the App at any time, and some updates may be needed to keep using it. We do not promise to keep the App working with every device or operating system version. You can stop using the App at any time by deleting it. We may end your license if you break these terms, if the law requires it, or if we stop offering the App. When the license ends, you must stop using the App and delete it from your device. Sections 3 (ownership and feedback) and 9 to 15 survive the end of these terms.
+
+## 9. Disclaimer of warranties
+
+To the extent the law allows, the App is provided "as is" and "as available", without warranties of any kind, whether express or implied, including warranties of merchantability, fitness for a particular purpose, accuracy, and non-infringement. We do not promise that the App will be uninterrupted, error-free, or always available.
+
+## 10. Limitation of liability
+
+To the extent the law allows, we will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, profits, or goodwill, arising from or related to the App or these terms, even if we were told such damages were possible. To the extent the law allows, our total liability for all claims arising from or related to the App or these terms is limited to the greater of the amount you paid us for the App in the 12 months before the claim arose, or US$50.
+
+Some places do not allow these exclusions or limits, so they may not all apply to you. Nothing in these terms limits liability that cannot be limited by law, such as liability for fraud, or for death or personal injury caused by negligence.
+
+## 11. Indemnity
+
+To the extent the law allows, you agree to defend and indemnify Modrn Magic LLC and its owners against any claims, losses, and costs, including reasonable legal fees, arising from your misuse of the App or your breach of these terms.
+
+## 12. Changes to these terms
+
+We may update these terms. We will post the new version on this page and update the date at the top. If a change is material, we will tell you in the App or in its store listing notes where we can before it takes effect. If you keep using the App after the change takes effect, you accept the new terms. If you do not agree, stop using the App.
+
+## 13. Governing law and venue
+
+These terms are governed by the laws of the State of California, USA, without regard to its conflict of laws rules. Any dispute arising from these terms or the App will be brought in the state or federal courts located in San Diego County, California, and you and we consent to their jurisdiction. Nothing in these terms removes any protection you have under the mandatory consumer law of the country or state where you live, including the right to bring a claim in your local courts.
+
+## 14. Severability
+
+If any part of these terms is found unenforceable, that part will be limited or removed to the minimum extent needed, and the rest of these terms stays in effect.
+
+## 15. Entire agreement
+
+These terms and the Flowmoro privacy policy are the entire agreement between you and us about the App, and they replace any earlier terms. If we do not enforce a part of these terms, that is not a waiver of our right to enforce it later. You may not transfer these terms to anyone else. We may transfer them to a business that takes over the App.
+
+## 16. Contact us
+
+Modrn Magic LLC, San Diego, California, USA  
+Email: support@modrnmagic.app
