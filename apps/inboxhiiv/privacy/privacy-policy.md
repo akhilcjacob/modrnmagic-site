@@ -1,3 +1,3 @@
-# InboxHiive privacy policy
+# This document moved
 
-InboxHiive publishes its privacy policy at <https://inboxhiive.com/privacy>.
+The current version is at https://inboxhiive.com/privacy
