@@ -1,3 +1,3 @@
-# InboxHiive terms of service
+# This document moved
 
-InboxHiive publishes its terms of service at <https://inboxhiive.com/terms>.
+The current version is at https://inboxhiive.com/terms
